@@ -22,7 +22,7 @@
     <![endif]-->
 
     <!--style for VK vidget -->
-	<script type="text/javascript" src="https://vk.com/js/api/openapi.js?168"></script>
+	<script type="text/javascript" src="https://vk.com/js/api/openapi.js?169"></script>
 	
 	<script type="text/javascript">
 	  VK.init({apiId: 5192617, onlyWidgets: true});
@@ -30,25 +30,6 @@
     <!--style for VK vidget -->
 </head>
 <body>
-	<!-- Виджет ВК. Асинхронная инициализация -->
-	<!--div id="vk_api_transport"></div>
-	<script type="text/javascript">
-	  window.vkAsyncInit = function() {
-	    VK.init({
-	      apiId: 5192617
-	    });
-	  };
-	
-	  setTimeout(function() {
-	    var el = document.createElement("script");
-	    el.type = "text/javascript";
-	    el.src = "https://vk.ru/js/api/openapi.js?169";
-	    el.async = true;
-	    document.getElementById("vk_api_transport").appendChild(el);
-	  }, 0);
-	</script-->
-	<!-- Виджет ВК. Асинхронная инициализация -->
-
 <!-- 23 february, lenta -->
 <!--div class="d-page_day">
     <div class="d-page__content">
@@ -205,13 +186,6 @@ window.yaContextCb.push(() => {
 			<script type="text/javascript">
 			  VK.Widgets.Comments("vk_comments", {limit: 20, attach: "*", pageUrl: "uncle-vania.ga"});
 			</script>
-			<!--div id="vk_comments"></div>
-			<script type="text/javascript">
-			    window.onload = function () {
-			     VK.init({apiId: 5192617, onlyWidgets: true});
-			     VK.Widgets.Comments("vk_comments", {limit: 20, attach: "*", pageUrl: "uncle-vania.ga"});
-			    }
-			</script-->
         </div>
     </div>
 </div>
