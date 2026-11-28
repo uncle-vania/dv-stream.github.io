@@ -1,6 +1,6 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.1//EN">
 <html>
-<head>
+<!--head>
   <script src="https://vk.com/js/api/xd_connection.js?2" type="text/javascript"></script>
 	<script type="text/javascript">
 	  VK.init({apiId: 5192617, onlyWidgets: true},'5.103');
@@ -14,4 +14,19 @@
 			</script>
 
 </body>
-</html>
+</html-->
+<head>
+	<!-- Put this script tag to the <head> of your page -->
+<script type="text/javascript" src="https://vk.ru/js/api/openapi.js?168"></script>
+<script type="text/javascript">
+  VK.init({ apiId: 7794785, onlyWidgets: true });
+</script>
+</head>
+	<body>
+<!-- Put this div tag to the place, where the Comments block will be -->
+<div id="vk_comments"></div>
+<script type="text/javascript">
+  VK.Widgets.Comments("vk_comments", {limit: 10, attach: "*"});
+</script>
+
+</body>
